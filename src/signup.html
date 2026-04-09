@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <div class="w-[950px] h-[620px] flex relative gap-10 pl-20 rounded-xl">
+    
+    <div class="absolute top-6 left-6">
+      <img src="/img/arrow.png" class="w-7 h-7 cursor-pointer">
+    </div>
+
+    <div class="w-[45%] flex items-center justify-center">
+      <img src="/img/mobile-shopping.png" class="w-[270px]">
+    </div>
+
+    <div class="w-[55%] flex flex-col justify-center items-start ml-6">
+
+      <h1 class="text-3xl font-bold mb-2">Welcome</h1>
+      <p class="text-gray-500 text-sm mb-6">
+        Welcome to Luxora - Let’s create your account
+      </p>
+
+      <div class="bg-[#0B2233] text-white flex items-center justify-center gap-2 py-3 rounded-full mb-5 w-[85%]">
+        <img src="/img/google.png" class="w-5">
+        Login with Google
+      </div>
+
+      <p class="text-center text-sm mb-4 w-[85%]">OR</p>
+
+      <label class="text-sm mb-1">First Name</label>
+      <input type="text"
+        class="w-[85%] bg-[#0B2233] text-white px-4 py-3 rounded-full mb-4 outline-none"/>
+
+      <label class="text-sm mb-1">Last Name</label>
+      <input type="text"
+        class="w-[85%] bg-[#0B2233] text-white px-4 py-3 rounded-full mb-4 outline-none"/>
+
+      <label class="text-sm mb-1">Email</label>
+        <input type="email" name="email" required 
+        class="w-[85%] bg-[#0B2233] text-white px-4 py-3 rounded-full mb-4 outline-none"/>
+
+      <div class="flex items-center gap-2 mb-5 w-[85%]">
+        <input type="checkbox" class="w-4 h-4 accent-lime-400">
+        <p class="text-xs">
+          I agree to all Term, Privacy Policy and Fees
+        </p>
+      </div>
+
+      <button class="w-[85%] bg-lime-400 py-3 rounded-full font-semibold mb-4">
+        Create Account
+      </button>
+
+      <p class="text-sm w-[85%] text-center">
+        Already have an account?
+      <a href="login.html" class="hover:text-lime-400 transition">Login</a>
+    </div>
+      </p>
+    </div>
+  </div>
+</body>
+
+</body>
+</html>
